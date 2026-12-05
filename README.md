@@ -11,10 +11,6 @@ I like to work on fun physics simulations, creative coding and a few other exper
 # My Stats
 
 <p align="center">
-<img align="center" src="https://img.shields.io/github/stars/zainkhan-afk"/>
-</p>
-
-<p align="center">
   <img align="center" src="https://readme-stats-github.pages.dev/api?username=zainkhan-afk&theme=dark"/>
 </p>
 
